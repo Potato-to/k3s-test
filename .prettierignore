@@ -1,0 +1,12 @@
+node_modules
+dist
+unpackage
+packages
+internal
+skills/reuse-first
+docs/generated/project-facts.json
+pnpm-lock.yaml
+package-lock.json
+src/manifest.json
+vite.config.*.timestamp-*.mjs
+

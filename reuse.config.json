@@ -1,0 +1,12 @@
+{
+  "project": ".",
+  "platform": "web",
+  "catalogs": ["docs/capabilities.json"],
+  "catalogCoverage": {
+    "excludePackages": ["@vben/*", "@vben-core/*"]
+  },
+  "candidates": [],
+  "generated": "docs/generated/project-facts.json",
+  "applicationRoots": ["src"],
+  "purePackages": []
+}

@@ -1,0 +1,37 @@
+{
+  "name": "jk-k3s",
+  "version": "0.1.0",
+  "description": "项目已核实的本地能力",
+  "items": [
+    {
+      "id": "project-request",
+      "name": "createRequest",
+      "category": "请求",
+      "summary": "通过项目请求封装发起请求并处理业务响应。",
+      "source": "src/services/request.ts",
+      "exports": ["createRequest", "request", "apiRequest"],
+      "interface": "createRequest(config?: RequestConfig) 返回含 request、get、post、put、delete 方法的客户端。默认校验业务码，成功时返回响应体，失败时抛出 AppError。使用项目默认配置时可直接调用 request。",
+      "example": "import { createRequest } from '@/services/request';\nconst client = createRequest({ baseURL: import.meta.env.VITE_API_BASE_URL, timeout: 5000 });\nconst response = await client.get('/example');",
+      "environment": {
+        "platforms": ["web"],
+        "framework": "vue"
+      },
+      "status": "local"
+    },
+    {
+      "id": "project-error",
+      "name": "handleError",
+      "category": "异常处理",
+      "summary": "统一处理未捕获异常和显式上报的业务异常。",
+      "source": "src/services/error.ts",
+      "exports": ["handleError"],
+      "interface": "handleError(error: unknown, options?: HandleOptions): AppError 将异常交给项目的统一处理器并返回归一化结果。常规异常会记录并提示，silent: true 仅关闭提示，取消异常直接返回。",
+      "example": "import { handleError } from '@/services/error';\nhandleError(new Error('保存失败'));",
+      "environment": {
+        "platforms": ["web"],
+        "framework": "vue"
+      },
+      "status": "local"
+    }
+  ]
+}
