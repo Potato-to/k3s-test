@@ -40,6 +40,8 @@ src/modules/system 定义共用业务字段与仓库，src/ui.ts 和 src/admin-c
 
 ## 生产部署
 
+在 Jenkins 自由风格任务中运行 `bash deploy/jenkins.sh`，构建镜像、推送 Harbor 并发布到 K3s。见 [Jenkins 自动部署](docs/jenkins-deploy.md)。
+
 将 `dist` 放到站点根目录。使用同源接口时，以下 Nginx 示例保留默认的 `/api` 和 `/files/upload` 路径，只有页面路由回退到 `index.html`。按实际站点修改监听端口、静态目录、后端地址及接口前缀。
 
 ```nginx

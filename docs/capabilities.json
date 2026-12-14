@@ -32,6 +32,21 @@
         "framework": "vue"
       },
       "status": "local"
+    },
+    {
+      "id": "project-jenkins-deploy",
+      "name": "Jenkins 前端部署",
+      "category": "部署",
+      "summary": "构建前端镜像、推送 Harbor 并等待 K3s 滚动发布完成。",
+      "source": "deploy/jenkins.sh",
+      "exports": [],
+      "interface": "bash deploy/jenkins.sh [all|build|push|deploy]。以 Git 提交和 BUILD_NUMBER 标记镜像。构建读取项目 .npmrc，推送读取 HARBOR_USER 和 HARBOR_PASSWORD，部署读取 KUBECONFIG。",
+      "example": "在 Jenkins 绑定凭据后执行 bash deploy/jenkins.sh。",
+      "keywords": ["CI/CD", "Docker", "Harbor", "K3s", "Kubernetes", "deploy"],
+      "environment": {
+        "platforms": ["web"]
+      },
+      "status": "local"
     }
   ]
 }

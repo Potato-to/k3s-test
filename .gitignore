@@ -3,3 +3,5 @@ dist/
 unpackage/
 *.local
 *.log
+*.npmrc-secret
+*.kubeconfig

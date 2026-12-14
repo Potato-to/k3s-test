@@ -1,0 +1,9 @@
+.git
+.vscode
+.npmrc
+**/node_modules
+**/dist
+**/*.local
+**/*.log
+**/*.npmrc-secret
+*.kubeconfig
